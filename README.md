@@ -4,7 +4,7 @@
 ---
 
 ## 💼 Professional Summary
-Data Analyst with experience in **Accounts Payable operations at Bayer**, working with SAP and financial data. Skilled in transforming raw data into actionable insights using SQL, Excel, and BI tools.
+Data Analyst with experience in **Accounts Payable operations at Bayer**, working with SAP and financial data. Skilled in transforming raw data into actionable insights using SQL, Excel, Power BI and AI tools.
 
 Strong understanding of **business processes, reporting, and data-driven decision-making**.
 
@@ -15,7 +15,8 @@ Strong understanding of **business processes, reporting, and data-driven decisio
 - 📈 Business Insights & KPI Tracking  
 - 🔍 Data Cleaning & Transformation  
 - 💰 Financial Data Analysis  
-- ⚙️ Process Improvement  
+- ⚙️ Process Improvement
+- 🤖 AI Tools & Workflow Automation
 
 ---
 
@@ -23,7 +24,7 @@ Strong understanding of **business processes, reporting, and data-driven decisio
 - **Languages:** SQL, Python  
 - **Visualization:** Power BI, Tableau  
 - **Tools:** Excel, SAP  
-- **Other:** Data Cleaning, Dashboarding  
+- **Other:** Data Cleaning, Dashboarding, Prompt Engineering 
 
 ---
 
